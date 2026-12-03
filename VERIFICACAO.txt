@@ -1,0 +1,26 @@
+SA02 LIMA — Trilha
+Autor: Guilherme Henrique
+
+Requisitos relatados no feedback:
+[implementado] Login demonstrativo: index.html e app.js.
+[implementado] Perfil editável: perfil.html e app.js.
+[implementado] Consulta com pesquisa, filtro, resultado vazio e leitura: consulta.html e app.js.
+[criado] Figma com três telas editáveis e navegação entre Login, Consulta e Perfil; link no README.
+[entrega] Código no repositório escolar. Nenhum ZIP faz parte da entrega.
+
+Verificação de código: sintaxe JavaScript e referências locais conferidas. A prévia local foi bloqueada pelo ambiente. Não se declara execução dos testes de interface abaixo.
+
+Roteiro manual pendente:
+1. Abrir index.html. Tentar senha incorreta; conferir a mensagem. Entrar com aluno@trilha.exemplo / trilha123.
+2. Usar Mostrar e Ocultar senha.
+3. Pesquisar HTML e acessibilidade; combinar categoria e termo.
+4. Pesquisar termo inexistente e limpar pesquisa.
+5. Abrir material; fechar pelo botão e pela tecla Escape.
+6. Alterar nome, interesse e objetivo no perfil. Salvar e voltar à Biblioteca para conferir o nome.
+7. Sair e tentar acessar perfil.html diretamente; deve voltar ao login.
+8. Conferir leitura e disposição em telas de 360 e 1366 pixels.
+9. Percorrer controles com Tab e Enter, conferindo foco visível.
+
+Limites: login simulado em sessionStorage; sem autenticação real, servidor ou banco de dados. Não usar dados pessoais reais.
+O DOCX do enunciado recebido estava vazio (0 bytes). A conformidade integral depende da conferência do enunciado legível e da avaliação docente.
+Desenvolvido com assistência de IA; revisar e compreender antes da apresentação.
